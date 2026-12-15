@@ -1,2 +1,0 @@
-# Req.gd-queue
-queue
